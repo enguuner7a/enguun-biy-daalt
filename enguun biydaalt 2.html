@@ -1,0 +1,29 @@
+<html>
+    <head>
+<style>
+    body{
+        background-color: rgb(188, 217, 255);
+    }
+</style>
+    </head>
+    <body>
+        <input type="password" id="password1"/>write your password<br>
+        <input type="password" id="password"/>check your password<br>
+        <button onclick="oloh()">check</button>
+        <p id="demo"></p>
+        <script>
+            function oloh(){
+                var a,b;
+                a=document.getElementById("password1").value;
+                b=document.getElementById("password").value;
+                if(a==b){
+                    document.getElementById("demo").innerHTML="your password is legit";
+                }else{
+                    document.getElementById("demo").innerHTML="your password was not legit";
+                }
+            }
+        </script>
+        <a href="enguun biydaalt1.html">go back</a><br>
+        <a href="enguun biydaalt3.html">address</a>
+    </body>
+</html>

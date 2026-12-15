@@ -1,0 +1,29 @@
+<html>
+    <head>
+<style>
+    body{
+        background-color: rgb(255, 188, 188);
+    }
+</style>
+    </head>
+    <body>
+        <input type="number" id="too1"/>write your level here<br>
+        <input type="number" id="too2"/>write your age here<br>
+        <button onclick="oloh()">can i enter?</button>
+        <p id="demo"></p>
+        <script>
+            function oloh(){
+                var a,b;
+                a=Number(document.getElementById("too1").value);
+                b=Number(document.getElementById("too2").value);
+                if(a>=5 && b>=13){
+                    document.getElementById("demo").innerHTML="you can enter";
+                }else{
+                    document.getElementById("demo").innerHTML="you cannot enter";
+                }
+            }
+        </script>
+        <a href="enguun biydaalt 2.html">password zohioh</a>
+        <a href="enguun biydaalt3.html"></a>
+    </body>
+</html>
